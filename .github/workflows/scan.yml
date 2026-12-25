@@ -1,0 +1,8 @@
+name: scan
+on: push
+jobs:
+  dependency-scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: "! grep -n 'num2words==0.5.15' requirements.txt"
